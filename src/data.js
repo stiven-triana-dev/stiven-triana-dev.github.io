@@ -154,6 +154,26 @@ export const proyectos = [
     enlaces: [{ texto: 'Ver el proyecto en GitHub', url: 'https://github.com/stiven-triana-dev/VisagData' }],
   },
   {
+    id: 'visagqa',
+    estado: 'En GitHub',
+    nombre: 'VisagQA',
+    tipo: 'Pruebas automáticas de punta a punta',
+    problema:
+      'Cada proyecto tenía pruebas por dentro, pero nadie lo probaba desde afuera, como lo usa una persona: abrir la página, elegir una talla, pagar, iniciar sesión con cada rol. Y las APIs tampoco se probaban directamente.',
+    solucion:
+      'Un repositorio de QA que prueba mis aplicaciones en el navegador con Playwright y sus APIs con Postman, como lo haría un analista QA, sin tocar los datos reales de producción.',
+    decisiones: [
+      '45 pruebas de navegador con Playwright sobre VisagShop (catálogo, carrito, pedido, cuentas y panel), VisagStock y UniGest con sus tres roles.',
+      '97 peticiones y 117 comprobaciones de API con Postman y Newman sobre las cuatro aplicaciones, con reportes en HTML.',
+      'Encontraron 6 errores reales, por ejemplo un inicio de sesión que revelaba si un correo estaba registrado, y los corregí en cada proyecto.',
+    ],
+    stack: ['Playwright', 'TypeScript', 'Postman', 'Newman', 'Pruebas E2E', 'Pruebas de API', 'GitHub Actions'],
+    imagenes: [
+      { src: 'img/visagqa-reporte.png', alt: 'Reporte de Playwright con las 45 pruebas pasando y ningún fallo' },
+    ],
+    enlaces: [{ texto: 'Ver el proyecto en GitHub', url: 'https://github.com/stiven-triana-dev/VisagQA' }],
+  },
+  {
     id: 'muelitas',
     estado: 'Investigación',
     nombre: 'Mundo Muelitas',
@@ -190,7 +210,7 @@ export const principios = [
 export const trayectoria = [
   { fecha: 'Feb. 2024 – hoy', titulo: 'Ingeniería de Sistemas · UNISANGIL', texto: 'Sexto semestre. Grado previsto: diciembre de 2027.' },
   { fecha: 'May. 2024 – hoy', titulo: 'Semillero de investigación GIBD-SI', texto: 'Grupo HYDRA. Proyecto Mundo Muelitas y 2 ponencias en encuentros de semilleros.' },
-  { fecha: 'Ene. 2025 – Ene. 2026', titulo: 'Salvavidas · El Castillo Resort', texto: 'Supervisión de la seguridad de los usuarios, prevención de riesgos y respuesta ante emergencias.' },
+  { fecha: 'Ene. 2025 – Ene. 2026', titulo: 'Salvavidas · Hotel Castillo Resort San Gil', texto: 'Supervisión de la seguridad de los usuarios, prevención de riesgos y respuesta ante emergencias.' },
   { fecha: 'Ene. 2026 – Nov. 2026', titulo: 'Mesero · MonteMalva y Hype Market', texto: 'Atención al cliente en alta demanda, coordinando pedidos con cocina y el resto del equipo.' },
 ]
 
@@ -199,7 +219,7 @@ export const habilidades = [
   { grupo: 'Backend', items: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Node.js', 'Express', 'FastAPI', 'API REST'] },
   { grupo: 'Frontend', items: ['React', 'React Router', 'Vite', 'HTML', 'CSS', 'Diseño responsive'] },
   { grupo: 'Datos', items: ['PostgreSQL', 'Modelado relacional', 'Flyway', 'dbt', 'DuckDB', 'Power BI (DAX)', 'Modelo estrella'] },
-  { grupo: 'Calidad', items: ['JUnit', 'pytest', 'Vitest', 'Testing Library', 'Pruebas automatizadas', 'GitHub Actions'] },
+  { grupo: 'Calidad', items: ['JUnit', 'Mockito', 'pytest', 'Vitest', 'Testing Library', 'Playwright', 'Postman', 'Newman', 'Pruebas automatizadas', 'GitHub Actions'] },
   { grupo: 'IA', items: ['API de Claude y Gemini', 'Agentes con herramientas', 'Evaluaciones de agentes'] },
   { grupo: 'Herramientas', items: ['Git', 'GitHub', 'Maven', 'VS Code', 'Render', 'Unity'] },
 ]
