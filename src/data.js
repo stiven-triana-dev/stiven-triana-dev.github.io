@@ -28,13 +28,6 @@ export const clasesDePrueba = [
   'SesionSeguridadTest',
 ]
 
-export const cifras = [
-  { valor: '101', texto: 'pruebas automatizadas en UniGest, 0 fallos' },
-  { valor: '6', texto: 'proyectos propios, cuatro publicados en línea' },
-  { valor: '+2', texto: 'años en un semillero de investigación' },
-  { valor: '2', texto: 'ponencias en encuentros de semilleros' },
-]
-
 export const proyectos = [
   {
     id: 'unigest',
@@ -81,7 +74,7 @@ export const proyectos = [
     ],
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL', 'Sequelize', 'GitHub Actions', 'Render'],
     imagenes: [
-      { src: 'img/visagshop-home.png', alt: 'Página de inicio de VisagShop con el título Viste a tu manera, un jean y una gorra' },
+      { src: 'img/visagshop-home.webp', alt: 'Página de inicio de VisagShop con el título Viste a tu manera, un jean y una gorra' },
     ],
     enlaces: [
       { texto: 'Abrir la tienda', url: 'https://visagshop.onrender.com', nota: 'Puede tardar unos segundos en despertar' },
@@ -133,7 +126,7 @@ export const proyectos = [
     ],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'API de Claude / Gemini', 'pytest', 'Docker'],
     imagenes: [
-      { src: 'img/visagassist-chat.png', alt: 'Chat de VisagAssist abierto en VisagShop respondiendo con gorras de 45.000 pesos y sus enlaces' },
+      { src: 'img/visagassist-chat.webp', alt: 'Chat de VisagAssist abierto en VisagShop respondiendo con gorras de 45.000 pesos y sus enlaces' },
     ],
     enlaces: [
       { texto: 'Probarlo en la tienda', url: 'https://visagshop.onrender.com', nota: 'Botón "Pregúntale a Visag", abajo a la derecha' },
@@ -208,24 +201,6 @@ export const proyectos = [
   },
 ]
 
-export const principios = [
-  {
-    titulo: 'Prevenir antes que corregir',
-    texto:
-      'Fui salvavidas un año: el trabajo era ver el riesgo antes de que pasara algo. En el código hago lo mismo con pruebas automatizadas e integración continua.',
-  },
-  {
-    titulo: 'Seguridad desde el diseño',
-    texto:
-      'Roles, contraseñas cifradas, protección CSRF y validación de entradas se piensan desde el principio, no al final.',
-  },
-  {
-    titulo: 'IA con criterio',
-    texto:
-      'Uso IA para aprender, depurar y documentar más rápido. Reviso y entiendo cada línea que entra a mis proyectos.',
-  },
-]
-
 export const trayectoria = [
   { fecha: 'Feb. 2024 – hoy', titulo: 'Ingeniería de Sistemas · UNISANGIL', texto: 'Sexto semestre. Grado previsto: diciembre de 2027.' },
   { fecha: 'May. 2024 – hoy', titulo: 'Semillero de investigación GIBD-SI', texto: 'Grupo HYDRA. Proyecto Mundo Muelitas y 2 ponencias en encuentros de semilleros.' },
@@ -233,12 +208,152 @@ export const trayectoria = [
   { fecha: 'Ene. 2026 – Nov. 2026', titulo: 'Mesero · MonteMalva y Hype Market', texto: 'Atención al cliente en alta demanda, coordinando pedidos con cocina y el resto del equipo.' },
 ]
 
-export const habilidades = [
-  { grupo: 'Lenguajes', items: ['Java', 'JavaScript', 'TypeScript', 'SQL', 'Python (básico)'] },
-  { grupo: 'Backend', items: ['Spring Boot', 'Spring Security', 'Spring Data JPA', 'Node.js', 'Express', 'FastAPI', 'API REST'] },
-  { grupo: 'Frontend', items: ['React', 'React Router', 'Vite', 'HTML', 'CSS', 'Diseño responsive'] },
-  { grupo: 'Datos', items: ['PostgreSQL', 'Modelado relacional', 'Flyway', 'dbt', 'DuckDB', 'Power BI (DAX)', 'Modelo estrella'] },
-  { grupo: 'Calidad', items: ['JUnit', 'Mockito', 'pytest', 'Vitest', 'Testing Library', 'Playwright', 'Postman', 'Newman', 'Pruebas automatizadas', 'GitHub Actions'] },
-  { grupo: 'IA', items: ['API de Claude y Gemini', 'Agentes con herramientas', 'Evaluaciones de agentes'] },
-  { grupo: 'Herramientas', items: ['Git', 'GitHub', 'Maven', 'VS Code', 'Render', 'Unity'] },
+export const roles = ['Backend con Java y Spring Boot', 'QA y pruebas automatizadas', 'Datos con SQL', 'IA aplicada']
+
+export const metodo = [
+  {
+    titulo: 'Entender el problema',
+    texto: 'Qué se pide, para qué y qué existe ya.',
+    ejemplo: 'En VisagQA recorrí la tienda antes de probarla y vi que el precio no viaja desde el navegador.',
+  },
+  {
+    titulo: 'Identificar los datos',
+    texto: 'Qué entra, qué sale y qué se puede tocar sin hacer daño.',
+    ejemplo: 'En VisagStock: cada talla, sus unidades y los cinco movimientos que cambian el stock.',
+  },
+  {
+    titulo: 'Construir la lógica',
+    texto: 'Las reglas, los casos límite y lo que puede fallar.',
+    ejemplo: 'Una prenda dañada no vuelve a la venta, y 8 despachos a la vez con 5 unidades dejan pasar solo 5.',
+  },
+  {
+    titulo: 'Escribir el algoritmo',
+    texto: 'El plan por etapas, antes de programar.',
+    ejemplo: 'VisagQA se construyó en 4 etapas: tienda, inventario y UniGest, APIs y GitHub Actions.',
+  },
+  {
+    titulo: 'Obtener el resultado',
+    texto: 'Comprobarlo con pruebas, no con confianza.',
+    ejemplo: 'UniGest corre 101 pruebas en cada cambio, con 0 fallos.',
+  },
+]
+
+export const terminales = [
+  {
+    id: 'unigest',
+    nombre: 'UniGest',
+    comando: 'mvn test',
+    pruebas: clasesDePrueba,
+    resultado: ['Tests run: 101, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
+  },
+  {
+    id: 'visagshop',
+    nombre: 'VisagShop',
+    comando: 'npm test',
+    pruebas: ['pages.test.js', 'orders.test.js', 'validations.test.js', 'exports.test.js', 'importCatalog.test.js', 'assistant.test.js', 'sprint4Contract.test.js', 'database.test.js'],
+    resultado: ['40 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
+  },
+  {
+    id: 'visagstock',
+    nombre: 'VisagStock',
+    comando: 'npm test',
+    pruebas: ['api.test.ts', 'estado.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx'],
+    resultado: ['45 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+  },
+  {
+    id: 'visagassist',
+    nombre: 'VisagAssist',
+    comando: 'pytest',
+    pruebas: ['test_agente.py', 'test_api.py', 'test_chat.py', 'test_herramientas.py', 'test_identidad.py', 'test_limites.py', 'test_seguridad.py', 'test_solo_lectura.py'],
+    resultado: ['380 passed', 'Evaluaciones del agente: 42/42'],
+  },
+  {
+    id: 'visagqa',
+    nombre: 'VisagQA',
+    comando: 'npx playwright test',
+    pruebas: ['tienda/catalogo.spec.ts', 'tienda/carrito.spec.ts', 'tienda/pedido.spec.ts', 'tienda/cuentas.spec.ts', 'tienda/administracion.spec.ts', 'inventario/inventario.spec.ts', 'en-linea/unigest.spec.ts', 'en-linea/visagstock.spec.ts'],
+    resultado: ['45 passed', 'API: 117 comprobaciones con Newman'],
+  },
+]
+
+export const pilares = [
+  {
+    palabra: 'Backend',
+    texto: 'APIs con Java, Spring Boot y Node.js, con permisos por rol y seguridad pensada desde el diseño.',
+  },
+  {
+    palabra: 'Pruebas',
+    texto: 'Cada proyecto llega con sus pruebas automatizadas. Elige uno y córrelas:',
+    terminal: true,
+  },
+  {
+    palabra: 'Datos',
+    texto: 'PostgreSQL, modelado relacional, dbt y Power BI para convertir datos desordenados en respuestas.',
+  },
+  {
+    palabra: 'IA',
+    texto: 'Un agente en producción que solo consulta con herramientas fijas de solo lectura y se mide con evaluaciones.',
+  },
+]
+
+export const panel = {
+  cifras: [
+    { valor: '611', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '4', texto: 'aplicaciones publicadas en línea' },
+    { valor: '6', texto: 'errores reales encontrados con VisagQA' },
+    { valor: '+2', texto: 'años en un semillero de investigación' },
+  ],
+  barras: [
+    { nombre: 'VisagAssist', valor: 380 },
+    { nombre: 'UniGest', valor: 101 },
+    { nombre: 'VisagStock', valor: 45 },
+    { nombre: 'VisagQA', valor: 45 },
+    { nombre: 'VisagShop', valor: 40 },
+  ],
+}
+
+export const servicios = [
+  { icono: 'servidor', titulo: 'Backend y APIs', texto: 'APIs REST con Spring Boot o Node.js, roles y validación en el servidor.', prueba: 'UniGest · VisagStock' },
+  { icono: 'escudo', titulo: 'Pruebas y QA', texto: 'Pruebas unitarias, de integración, de API y de punta a punta en cada cambio.', prueba: 'VisagQA · 6 errores encontrados' },
+  { icono: 'base', titulo: 'Bases de datos y SQL', texto: 'Modelos relacionales, migraciones versionadas y bloqueos para no vender de más.', prueba: 'PostgreSQL · Flyway' },
+  { icono: 'grafica', titulo: 'Datos y tableros', texto: 'Limpieza con dbt, modelo estrella y tableros en Power BI.', prueba: 'VisagData' },
+  { icono: 'chispa', titulo: 'IA aplicada', texto: 'Agentes con herramientas, identidad firmada y evaluaciones.', prueba: 'VisagAssist · 42/42' },
+  { icono: 'pantalla', titulo: 'Frontend con React', texto: 'Interfaces en React y TypeScript que también funcionan en el celular.', prueba: 'VisagStock' },
+]
+
+export const tecnologias = [
+  'Java',
+  'Spring Boot',
+  'Spring',
+  'PostgreSQL',
+  'TypeScript',
+  'JavaScript',
+  'React',
+  'Node.js',
+  'Express',
+  'Python',
+  'FastAPI',
+  'JUnit 5',
+  'pytest',
+  'Vitest',
+  'Testing Library',
+  'Playwright',
+  'Postman',
+  'GitHub Actions',
+  'Docker',
+  'Git',
+  'Maven',
+  'Flyway',
+  'Hibernate',
+  'Sequelize',
+  'Zod',
+  'Swagger',
+  'dbt',
+  'DuckDB',
+  'Power BI',
+  'Claude',
+  'Gemini',
+  'Vite',
+  'Render',
+  'Unity',
 ]
