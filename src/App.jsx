@@ -20,7 +20,7 @@ function CorridaDePruebas() {
   const terminado = hechas >= total
 
   return (
-    <figure className="corrida" aria-label="Pruebas automatizadas de UniGest: 100 pruebas, 0 fallos">
+    <figure className="corrida" aria-label="Pruebas automatizadas de UniGest: 101 pruebas, 0 fallos">
       <div className="corrida__barra" aria-hidden="true">
         <span className="corrida__puntos">
           <i />
@@ -39,7 +39,7 @@ function CorridaDePruebas() {
         {terminado ? (
           <>
             {'\n'}
-            <span className="c-res">Tests run: 100, Failures: 0, Errors: 0</span>
+            <span className="c-res">Tests run: 101, Failures: 0, Errors: 0</span>
             {'\n'}
             <span className="c-build">BUILD SUCCESS</span>
           </>
@@ -82,34 +82,58 @@ function Tema() {
   )
 }
 
-function Proyecto({ p, grande }) {
+function Proyecto({ p, invertido }) {
   const imagen = p.imagenes[0]
   return (
-    <article className={`tarjeta proyecto ${grande ? 'proyecto--grande' : ''}`} id={p.id}>
+    <article className={`tarjeta proyecto${imagen ? '' : ' proyecto--sin-imagen'}${invertido ? ' proyecto--invertido' : ''}`} id={p.id}>
       {imagen && (
         <div className="proyecto__imagen">
           <img src={base + imagen.src} alt={imagen.alt} loading="lazy" />
         </div>
       )}
       <div className="proyecto__texto">
-        <span className="estado">{p.estado}</span>
-        <h3>{p.nombre}</h3>
-        <p className="proyecto__tipo">{p.tipo}</p>
-        <p>{p.problema}</p>
-        <p>{p.solucion}</p>
-        {grande && (
+        <div className="proyecto__cabeza">
+          <span className="estado">{p.estado}</span>
+          <h3>{p.nombre}</h3>
+          <p className="proyecto__tipo">{p.tipo}</p>
+        </div>
+        <div className="bloque">
+          <h4 className="bloque__titulo">El problema</h4>
+          <p className="problema">{p.problema}</p>
+        </div>
+        <div className="bloque">
+          <h4 className="bloque__titulo">Decisiones</h4>
           <ul className="decisiones">
             {p.decisiones.map((d) => (
-              <li key={d}>{d}</li>
+              <li key={d.titulo}>
+                <strong>{d.titulo}</strong>, porque {d.porque}
+              </li>
             ))}
           </ul>
-        )}
-        <p className="stack">{p.stack.join(' / ')}</p>
+        </div>
+      </div>
+      <div className="bloque proyecto__resultados">
+        <h4 className="bloque__titulo">Resultado</h4>
+        <dl className="resultados">
+          {p.resultados.map((r) => (
+            <div key={r.texto} className="resultado">
+              <dt>{r.valor}</dt>
+              <dd>{r.texto}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <div className="proyecto__pie">
+        <ul className="stack" aria-label="Tecnologías">
+          {p.stack.map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ul>
         {p.enlaces.length > 0 && (
           <p className="proyecto__enlaces">
             {p.enlaces.map((e) => (
               <a key={e.url} href={e.url} target="_blank" rel="noopener noreferrer" title={e.nota}>
-                {e.texto}
+                {e.texto} <span aria-hidden="true">↗</span>
               </a>
             ))}
           </p>
@@ -120,8 +144,6 @@ function Proyecto({ p, grande }) {
 }
 
 export default function App() {
-  const [principal, ...otros] = proyectos
-
   return (
     <>
       <a className="saltar" href="#contenido">
@@ -197,10 +219,10 @@ export default function App() {
 
         <section className="seccion" id="proyectos" aria-labelledby="t-proyectos">
           <h2 id="t-proyectos" className="seccion__titulo">Qué he construido</h2>
-          <Proyecto p={principal} grande />
-          <div className="proyectos__fila">
-            {otros.map((p) => (
-              <Proyecto key={p.id} p={p} />
+          <p className="seccion__intro">Cada proyecto en tres partes: el problema, las decisiones que tomé y por qué, y lo que se logró.</p>
+          <div className="proyectos">
+            {proyectos.map((p, i) => (
+              <Proyecto key={p.id} p={p} invertido={i % 2 === 1} />
             ))}
           </div>
           <p className="seccion__nota">
