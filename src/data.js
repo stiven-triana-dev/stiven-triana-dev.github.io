@@ -166,6 +166,7 @@ export const proyectos = [
       '45 pruebas de navegador con Playwright sobre VisagShop (catálogo, carrito, pedido, cuentas y panel), VisagStock y UniGest con sus tres roles.',
       '97 peticiones y 117 comprobaciones de API con Postman y Newman sobre las cuatro aplicaciones, con reportes en HTML.',
       'Encontraron 6 errores reales, por ejemplo un inicio de sesión que revelaba si un correo estaba registrado, y los corregí en cada proyecto.',
+      'Todo corre solo en GitHub Actions: en cada cambio contra copias nuevas de la tienda y el inventario, y de lunes a viernes contra las aplicaciones publicadas, con los reportes guardados.',
     ],
     stack: ['Playwright', 'TypeScript', 'Postman', 'Newman', 'Pruebas E2E', 'Pruebas de API', 'GitHub Actions'],
     imagenes: [
