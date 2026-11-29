@@ -2,6 +2,17 @@ import {
   siOpenjdk,
   siSpringboot,
   siSpring,
+  siSpringsecurity,
+  siNeon,
+  siSqlalchemy,
+  siPydantic,
+  siJsonwebtokens,
+  siReactrouter,
+  siHtml5,
+  siCss,
+  siEjs,
+  siGsap,
+  siEslint,
   siPostgresql,
   siTypescript,
   siJavascript,
@@ -36,6 +47,17 @@ const logos = {
   Java: siOpenjdk,
   'Spring Boot': siSpringboot,
   Spring: siSpring,
+  'Spring Security': siSpringsecurity,
+  Neon: siNeon,
+  SQLAlchemy: siSqlalchemy,
+  Pydantic: siPydantic,
+  JWT: siJsonwebtokens,
+  'React Router': siReactrouter,
+  HTML: siHtml5,
+  CSS: siCss,
+  EJS: siEjs,
+  GSAP: siGsap,
+  ESLint: siEslint,
   PostgreSQL: siPostgresql,
   TypeScript: siTypescript,
   JavaScript: siJavascript,
@@ -74,14 +96,26 @@ function oscuro(hex) {
   return 0.2126 * r + 0.7152 * g + 0.0722 * b < 70
 }
 
+const siglasPropias = {
+  Playwright: 'PW',
+  pgvector: 'PG',
+  Alembic: 'AL',
+  Newman: 'NW',
+  Mockito: 'MK',
+  dbt: 'dbt',
+  'Power BI': 'BI',
+}
+
 export function LogoTecnologia({ nombre }) {
   const icono = logos[nombre]
   if (!icono) {
-    const siglas = nombre
-      .split(' ')
-      .map((p) => p[0])
-      .join('')
-      .slice(0, 3)
+    const siglas =
+      siglasPropias[nombre] ??
+      nombre
+        .split(' ')
+        .map((p) => p[0])
+        .join('')
+        .slice(0, 3)
     return (
       <span className="tec__siglas" aria-hidden="true">
         {siglas}

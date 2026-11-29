@@ -152,52 +152,10 @@ export function useAnimacionesDePagina(raiz) {
         )
       }
 
-      const mm = gsap.matchMedia()
-      mm.add('(min-width: 961px)', () => {
-        const pasos = gsap.utils.toArray('.metodo__paso')
-        if (!pasos.length) return
-        gsap.set(pasos, { autoAlpha: 0, y: 40 })
-        gsap.set(pasos[0], { autoAlpha: 1, y: 0 })
-        const linea = gsap.timeline({
-          scrollTrigger: {
-            trigger: '.metodo',
-            start: 'top top',
-            end: `+=${pasos.length * 70}%`,
-            pin: true,
-            scrub: 0.6,
-            snap: { snapTo: 1 / (pasos.length - 1), duration: 0.4, ease: 'power1.inOut' },
-            onUpdate: (st) => {
-              const i = Math.min(pasos.length - 1, Math.round(st.progress * (pasos.length - 1)))
-              document.querySelectorAll('.metodo__punto').forEach((p, j) => p.classList.toggle('activo', j <= i))
-            },
-          },
-        })
-        linea.to('.metodo__barra span', { scaleY: 1, ease: 'none', duration: pasos.length - 1 }, 0)
-        pasos.forEach((paso, i) => {
-          if (i === 0) return
-          linea
-            .to(pasos[i - 1], { autoAlpha: 0, y: -40, duration: 0.5 }, i - 1 + 0.25)
-            .to(paso, { autoAlpha: 1, y: 0, duration: 0.5 }, i - 1 + 0.5)
-        })
-      })
-      mm.add('(max-width: 960px)', () => {
-        document.querySelectorAll('.metodo__punto').forEach((p) => p.classList.add('activo'))
-        gsap.utils.toArray('.metodo__paso').forEach((paso) => {
-          gsap.from(paso, {
-            opacity: 0,
-            y: 28,
-            duration: 0.8,
-            ease: 'power3.out',
-            scrollTrigger: { trigger: paso, start: 'top 90%', once: true },
-          })
-        })
-      })
-
       ScrollTrigger.sort()
       ScrollTrigger.refresh()
 
       return () => {
-        mm.revert()
         document.documentElement.classList.remove('animado')
       }
     },

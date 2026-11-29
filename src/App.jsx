@@ -508,35 +508,57 @@ function Proyecto({ p, abrir }) {
 }
 
 function Metodo() {
+  const [actual, setActual] = useState(0)
+  const total = metodo.length
+  const paso = metodo[actual]
+  const ir = (i) => setActual(Math.max(0, Math.min(total - 1, i)))
+  const numero = (i) => String(i + 1).padStart(2, '0')
+
   return (
     <section className="metodo" aria-labelledby="t-metodo">
       <div className="metodo__dentro">
         <div className="metodo__lado">
           <p className="etiqueta">Antes del código</p>
           <Titulo id="t-metodo" texto="Así pienso cada proyecto." className="seccion__titulo" />
-          <ol className="metodo__puntos" aria-hidden="true">
+          <ol className="metodo__puntos">
             {metodo.map((m, i) => (
-              <li key={m.titulo} className={`metodo__punto${i === 0 ? ' activo' : ''}`}>
-                <span>{String(i + 1).padStart(2, '0')}</span> {m.titulo}
+              <li key={m.titulo}>
+                <button
+                  type="button"
+                  className={`metodo__punto${i <= actual ? ' activo' : ''}`}
+                  aria-current={i === actual ? 'step' : undefined}
+                  onClick={() => ir(i)}
+                >
+                  <span>{numero(i)}</span> {m.titulo}
+                </button>
               </li>
             ))}
           </ol>
           <div className="metodo__barra" aria-hidden="true">
-            <span />
+            <span style={{ transform: `scaleY(${(actual + 1) / total})` }} />
           </div>
         </div>
-        <ol className="metodo__pasos">
-          {metodo.map((m, i) => (
-            <li key={m.titulo} className="metodo__paso tarjeta">
-              <span className="metodo__numero">{String(i + 1).padStart(2, '0')}</span>
-              <h3>{m.titulo}</h3>
-              <p>{m.texto}</p>
-              <p className="metodo__ejemplo">
-                <strong>Ejemplo real:</strong> {m.ejemplo}
-              </p>
-            </li>
-          ))}
-        </ol>
+        <div className="metodo__visor">
+          <article key={paso.titulo} className="metodo__paso tarjeta" aria-live="polite">
+            <span className="metodo__numero">{numero(actual)}</span>
+            <h3>{paso.titulo}</h3>
+            <p>{paso.texto}</p>
+            <p className="metodo__ejemplo">
+              <strong>Ejemplo real:</strong> {paso.ejemplo}
+            </p>
+          </article>
+          <div className="metodo__control">
+            <button type="button" className="metodo__flecha" onClick={() => ir(actual - 1)} disabled={actual === 0} aria-label="Paso anterior">
+              ←
+            </button>
+            <span className="metodo__cuenta">
+              {numero(actual)} / {numero(total - 1)}
+            </span>
+            <button type="button" className="metodo__flecha" onClick={() => ir(actual + 1)} disabled={actual === total - 1} aria-label="Paso siguiente">
+              →
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   )

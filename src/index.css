@@ -1246,23 +1246,36 @@ a {
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 48px;
   align-items: center;
-  min-height: 100vh;
+}
+.metodo__lado {
+  position: relative;
+  padding-left: 22px;
 }
 .metodo__puntos {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 12px;
+  gap: 4px;
 }
 .metodo__punto {
   display: flex;
   gap: 12px;
   align-items: baseline;
+  width: 100%;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
   color: var(--tinta-2);
   font-weight: 600;
   opacity: 0.4;
   transition: opacity 0.4s, color 0.4s;
+}
+.metodo__punto:hover {
+  opacity: 0.8;
 }
 .metodo__punto span {
   font: 0.8rem var(--mono);
@@ -1272,21 +1285,76 @@ a {
   opacity: 1;
   color: var(--tinta);
 }
-.metodo__barra {
-  display: none;
+.metodo__punto:focus-visible,
+.metodo__flecha:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 4px;
+  border-radius: 8px;
 }
-.metodo__pasos {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+.metodo__barra {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--linea);
+  overflow: hidden;
+}
+.metodo__barra span {
+  display: block;
+  height: 100%;
+  background: var(--acento);
+  box-shadow: 0 0 12px var(--acento);
+  transform-origin: top;
+  transition: transform 0.5s ease;
+}
+.metodo__visor {
   display: grid;
-  gap: 16px;
+  gap: 18px;
 }
 .metodo__paso {
   padding: 34px;
   display: flex;
   flex-direction: column;
   gap: 10px;
+  min-height: 330px;
+  animation: paso-entra 0.45s ease both;
+}
+@keyframes paso-entra {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+.metodo__control {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+}
+.metodo__cuenta {
+  font: 0.85rem var(--mono);
+  color: var(--tinta-2);
+}
+.metodo__flecha {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--linea);
+  background: var(--fondo-2);
+  color: var(--tinta);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.3s, background 0.3s, opacity 0.3s;
+}
+.metodo__flecha:hover:not(:disabled) {
+  border-color: var(--acento);
+  background: color-mix(in srgb, var(--acento) 18%, transparent);
+}
+.metodo__flecha:disabled {
+  opacity: 0.3;
+  cursor: default;
 }
 .metodo__numero {
   font-size: clamp(3rem, 7vw, 5.5rem);
@@ -1532,38 +1600,6 @@ a {
   }
 }
 
-@media (min-width: 961px) {
-  .metodo {
-    padding-top: 0;
-  }
-  .metodo__lado {
-    position: relative;
-    padding-left: 22px;
-  }
-  .metodo__barra {
-    display: block;
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    width: 3px;
-    border-radius: 3px;
-    background: var(--linea);
-    overflow: hidden;
-  }
-  .metodo__barra span {
-    display: block;
-    height: 100%;
-    background: var(--acento);
-    box-shadow: 0 0 12px var(--acento);
-    transform: scaleY(0);
-    transform-origin: top;
-  }
-  .metodo__paso {
-    grid-area: 1 / 1;
-  }
-}
-
 @media (max-width: 960px) {
   .nav nav {
     display: none;
@@ -1589,11 +1625,17 @@ a {
   }
   .metodo__dentro {
     grid-template-columns: 1fr;
-    min-height: 0;
     gap: 28px;
   }
-  .metodo__puntos {
+  .metodo__puntos,
+  .metodo__barra {
     display: none;
+  }
+  .metodo__lado {
+    padding-left: 0;
+  }
+  .metodo__paso {
+    min-height: 0;
   }
 }
 
@@ -1686,6 +1728,7 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .tarjeta,
   .tarjeta::after,
+  .metodo__barra span,
   .tec,
   .tec__logo,
   .proyecto__foto,
@@ -1695,6 +1738,7 @@ a {
   .tema {
     transition: none;
   }
+  .metodo__paso,
   .roles__cursor,
   .c-cursor,
   .disponible__punto::after,

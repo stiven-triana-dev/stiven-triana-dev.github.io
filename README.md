@@ -9,10 +9,10 @@ Sitio personal, desarrollador backend junior (Java · Spring Boot · PostgreSQL)
 - **Portada** con mi logo «ST» animado: las letras se dibujan solas, los anillos giran y el logo se inclina con el mouse. Mis roles se escriben y se borran solos.
 - **«Problema → Código»** y las palabras gigantes **Backend · Pruebas · Datos · IA**, que se llenan de color al bajar.
 - **Terminal interactiva**: eliges un proyecto (UniGest, VisagShop, VisagStock, VisagAssist o VisagQA) y "corre" sus pruebas con los nombres reales de sus archivos y su resultado real.
-- **Panel en números**: 611 pruebas automatizadas, 4 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
+- **Panel en números**: 686 pruebas automatizadas, 4 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
 - **Servicios** con íconos y **habilidades** con el logo de cada tecnología.
 - **Proyectos** en tarjetas; «Ver más» abre una ventana con el problema, las decisiones que tomé y por qué, y el resultado.
-- **Mi método de 5 pasos**, que se queda fijo y avanza mientras bajas.
+- **Mi método de 5 pasos**, que se recorre con flechas o tocando cada paso, sin frenar a quien solo quiere seguir bajando.
 - Modo oscuro por defecto y modo claro opcional.
 
 ## Tecnologías y por qué
@@ -60,4 +60,5 @@ La primera versión tenía tarjetas con mucho texto: contaba **qué** hice y una
 | La imagen de «Ver más» no hacía la transición al abrirse. | La imagen nueva no tenía tamaño hasta cargar, así que no había desde dónde animarla. | Darle su ancho y alto desde la tarjeta antes de animarla. |
 | La página se trababa un poco al bajar. | Desenfoques (`blur`) y sombras grandes en más de 40 tarjetas se recalculaban en cada cuadro. | Quité el efecto vidrio de las tarjetas y cambié los brillos por degradados que se ven igual y cuestan menos. El logo pausa sus animaciones cuando sale de la pantalla. |
 | Las imágenes de VisagShop y VisagAssist pesaban 413 KB y 183 KB. | Eran capturas en PNG. | Pasarlas a WebP: 67 KB y 54 KB. |
+| Con las animaciones apagadas, «Así pienso cada proyecto» mostraba el paso 05 encima de los demás y no se podían ver los otros. Con animaciones, la página se quedaba fija hasta pasar los 5 pasos. | Los 5 pasos estaban uno sobre otro y solo la animación al bajar los cambiaba. | Cambiarlo por una tarjeta con flechas: quien quiera ver los pasos los pasa, y quien no, sigue bajando. Funciona igual con o sin animaciones. |
 | «PROBLEMA» mostraba líneas raras dentro de las letras. | El contorno de texto (`text-stroke`) dibuja las uniones internas de la fuente. | Usar el texto relleno con un color tenue en lugar del contorno. |
