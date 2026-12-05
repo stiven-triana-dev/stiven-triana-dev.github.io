@@ -8,10 +8,11 @@ Sitio personal, desarrollador backend junior (Java · Spring Boot · PostgreSQL)
 
 - **Portada** con mi logo «ST» animado: las letras se dibujan solas, los anillos giran y el logo se inclina con el mouse. Mis roles se escriben y se borran solos.
 - **«Problema → Código»** y las palabras gigantes **Backend · Pruebas · Datos · IA**, que se llenan de color al bajar.
-- **Terminal interactiva**: eliges un proyecto (UniGest, VisagShop, VisagStock, VisagAssist o VisagQA) y "corre" sus pruebas con los nombres reales de sus archivos y su resultado real.
-- **Panel en números**: 686 pruebas automatizadas, 4 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
+- **Terminal interactiva**: eliges un proyecto (UniGest, VisagShop, VisagStock, VisagCompras, VisagAssist o VisagQA) y "corre" sus pruebas con los nombres reales de sus archivos y su resultado real.
+- **Panel en números**: 808 pruebas automatizadas, 5 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
 - **Servicios** con íconos y **habilidades** con el logo de cada tecnología.
 - **Proyectos** en tarjetas; «Ver más» abre una ventana con el problema, las decisiones que tomé y por qué, y el resultado.
+- **Certificaciones** en un apartado propio, con el emisor, los temas, la vigencia y el ID de cada una.
 - **Mi método de 5 pasos**, que se recorre con flechas o tocando cada paso, sin frenar a quien solo quiere seguir bajando.
 - Modo oscuro por defecto y modo claro opcional.
 

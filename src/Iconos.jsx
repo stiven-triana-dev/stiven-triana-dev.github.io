@@ -3,6 +3,7 @@ import {
   siSpringboot,
   siSpring,
   siSpringsecurity,
+  siDotnet,
   siNeon,
   siSqlalchemy,
   siPydantic,
@@ -48,6 +49,8 @@ const logos = {
   'Spring Boot': siSpringboot,
   Spring: siSpring,
   'Spring Security': siSpringsecurity,
+  '.NET': siDotnet,
+  'ASP.NET Core': siDotnet,
   Neon: siNeon,
   SQLAlchemy: siSqlalchemy,
   Pydantic: siPydantic,
@@ -104,6 +107,9 @@ const siglasPropias = {
   Mockito: 'MK',
   dbt: 'dbt',
   'Power BI': 'BI',
+  'C#': 'C#',
+  'EF Core': 'EF',
+  xUnit: 'xU',
 }
 
 export function LogoTecnologia({ nombre }) {

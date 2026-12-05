@@ -899,6 +899,50 @@ a {
   color: var(--acento-2);
 }
 
+.certificaciones {
+  display: grid;
+  gap: 16px;
+  max-width: 820px;
+}
+.certificado {
+  padding: 26px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.certificado__emisor {
+  font: 500 0.78rem var(--mono);
+  color: var(--acento-2);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.certificado h3 {
+  margin-top: 4px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.certificado__texto {
+  margin-top: 8px;
+  color: var(--tinta-2);
+  font-size: 0.96rem;
+}
+.certificado__detalles {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.certificado__detalles li {
+  font: 0.8rem var(--mono);
+  color: var(--tinta-2);
+  padding: 4px 10px;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+}
+
 .tecnologias {
   list-style: none;
   margin: 0;

@@ -95,7 +95,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '8 → 5', texto: 'despachos a la vez con 5 unidades: pasan exactamente 5' },
-      { valor: '45', texto: 'pruebas de API y de pantallas' },
+      { valor: '47', texto: 'pruebas de API y de pantallas' },
       { valor: '5', texto: 'tipos de movimiento con su motivo' },
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'Zod', 'PostgreSQL', 'Vitest', 'GitHub Actions'],
@@ -105,6 +105,32 @@ export const proyectos = [
     enlaces: [
       { texto: 'Probar como invitado', url: 'https://visagstock.onrender.com', nota: 'Botón "Entrar como invitado"; puede tardar un minuto en despertar' },
       { texto: 'Ver el código', url: 'https://github.com/stiven-triana-dev/VisagStock' },
+    ],
+  },
+  {
+    id: 'visagcompras',
+    estado: 'En línea',
+    nombre: 'VisagCompras',
+    tipo: 'API de compras a proveedores para VisagShop',
+    problema:
+      'La tienda sabía cuántas unidades entraban al inventario, pero no a quién se las compró ni cuánto le costaron.',
+    decisiones: [
+      { titulo: 'Recibir una orden suma al inventario de VisagStock en una sola transacción', porque: 'si algo falla a la mitad, no queda mercancía recibida sin sumar ni sumada dos veces.' },
+      { titulo: 'Todo cerrado por defecto, con JWT y dos roles', porque: 'una ruta nueva nunca queda abierta por olvido y el comprador no puede tocar el inventario.' },
+      { titulo: 'Demo con cuentas de prueba que no toca el inventario real', porque: 'cualquiera la prueba como comprador o administrador sin dañar los datos de la tienda.' },
+    ],
+    resultados: [
+      { valor: '120', texto: 'pruebas con xUnit' },
+      { valor: '2', texto: 'roles con permisos distintos' },
+      { valor: '429', texto: 'en el 6.º intento de inicio de sesión en un minuto' },
+    ],
+    stack: ['C#', '.NET 10', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'xUnit', 'Docker', 'GitHub Actions'],
+    imagenes: [
+      { src: 'img/visagcompras-docs.png', alt: 'Documentación de la API de VisagCompras con las cuentas de la demostración y las rutas de proveedores y órdenes de compra' },
+    ],
+    enlaces: [
+      { texto: 'Probar la demo', url: 'https://visagcompras.onrender.com/docs', nota: 'Puede tardar cerca de un minuto en despertar' },
+      { texto: 'Ver el código', url: 'https://github.com/stiven-triana-dev/VisagCompras' },
     ],
   },
   {
@@ -208,6 +234,15 @@ export const trayectoria = [
   { fecha: 'Ene. 2026 – Nov. 2026', titulo: 'Mesero · MonteMalva y Hype Market', texto: 'Atención al cliente en alta demanda, coordinando pedidos con cocina y el resto del equipo.' },
 ]
 
+export const certificaciones = [
+  {
+    emisor: 'Oracle',
+    nombre: 'Oracle Cloud Infrastructure Certified AI Foundations Associate',
+    texto: 'Fundamentos de IA, machine learning, deep learning, IA generativa y los servicios de IA de Oracle Cloud.',
+    detalles: ['Examen 1Z0-1122 · aprobado con 83 %', 'Diciembre de 2026 · válida hasta diciembre de 2028', 'ID 333913184OCI26AICFA'],
+  },
+]
+
 export const roles = ['Backend con Java y Spring Boot', 'QA y pruebas automatizadas', 'Datos con SQL', 'IA aplicada']
 
 export const metodo = [
@@ -257,8 +292,15 @@ export const terminales = [
     id: 'visagstock',
     nombre: 'VisagStock',
     comando: 'npm test',
-    pruebas: ['api.test.ts', 'estado.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx'],
-    resultado: ['45 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+    pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx'],
+    resultado: ['47 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+  },
+  {
+    id: 'visagcompras',
+    nombre: 'VisagCompras',
+    comando: 'dotnet test',
+    pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'PermisosApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
+    resultado: ['Passed: 120, Failed: 0', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagassist',
@@ -279,7 +321,7 @@ export const terminales = [
 export const pilares = [
   {
     palabra: 'Backend',
-    texto: 'APIs con Java, Spring Boot y Node.js, con permisos por rol y seguridad pensada desde el diseño.',
+    texto: 'APIs con Java y Spring Boot, Node.js y C# con .NET, con permisos por rol y seguridad pensada desde el diseño.',
   },
   {
     palabra: 'Pruebas',
@@ -298,22 +340,23 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '686', texto: 'pruebas automatizadas en mis proyectos' },
-    { valor: '4', texto: 'aplicaciones publicadas en línea' },
+    { valor: '808', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '5', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 455 },
+    { nombre: 'VisagCompras', valor: 120 },
     { nombre: 'UniGest', valor: 101 },
-    { nombre: 'VisagStock', valor: 45 },
+    { nombre: 'VisagStock', valor: 47 },
     { nombre: 'VisagQA', valor: 45 },
     { nombre: 'VisagShop', valor: 40 },
   ],
 }
 
 export const servicios = [
-  { icono: 'servidor', titulo: 'Backend y APIs', texto: 'APIs REST con Spring Boot o Node.js, roles y validación en el servidor.', prueba: 'UniGest · VisagStock' },
+  { icono: 'servidor', titulo: 'Backend y APIs', texto: 'APIs REST con Spring Boot, Node.js o ASP.NET Core, roles y validación en el servidor.', prueba: 'UniGest · VisagCompras' },
   { icono: 'escudo', titulo: 'Pruebas y QA', texto: 'Pruebas unitarias, de integración, de API y de punta a punta en cada cambio.', prueba: 'VisagQA · 6 errores encontrados' },
   { icono: 'base', titulo: 'Bases de datos y SQL', texto: 'Modelos relacionales, migraciones versionadas y bloqueos para no vender de más.', prueba: 'PostgreSQL · Flyway' },
   { icono: 'grafica', titulo: 'Datos y tableros', texto: 'Limpieza con dbt, modelo estrella y tableros en Power BI.', prueba: 'VisagData' },
@@ -326,6 +369,11 @@ export const tecnologias = [
   'Spring Boot',
   'Spring',
   'Spring Security',
+  'C#',
+  '.NET',
+  'ASP.NET Core',
+  'EF Core',
+  'xUnit',
   'PostgreSQL',
   'pgvector',
   'Neon',

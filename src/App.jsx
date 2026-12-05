@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
-import { contacto, proyectos, trayectoria, roles, metodo, terminales, pilares, panel, servicios, tecnologias } from './data.js'
+import { contacto, proyectos, trayectoria, certificaciones, roles, metodo, terminales, pilares, panel, servicios, tecnologias } from './data.js'
 import {
   gsap,
   sinMovimiento,
@@ -274,6 +274,34 @@ function Servicios() {
             <h3>{s.titulo}</h3>
             <p>{s.texto}</p>
             <span className="servicio__prueba">{s.prueba}</span>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function Certificaciones() {
+  return (
+    <section className="seccion" id="certificaciones" aria-labelledby="t-certificaciones">
+      <Etiqueta>Certificaciones</Etiqueta>
+      <Titulo id="t-certificaciones" texto="Lo que he certificado" className="seccion__titulo" />
+      <div className="certificaciones">
+        {certificaciones.map((c) => (
+          <article key={c.nombre} className="tarjeta certificado" data-revelar>
+            <span className="servicio__marco">
+              <IconoServicio nombre="escudo" />
+            </span>
+            <div>
+              <p className="certificado__emisor">{c.emisor}</p>
+              <h3>{c.nombre}</h3>
+              <p className="certificado__texto">{c.texto}</p>
+              <ul className="certificado__detalles">
+                {c.detalles.map((d) => (
+                  <li key={d}>{d}</li>
+                ))}
+              </ul>
+            </div>
           </article>
         ))}
       </div>
@@ -657,6 +685,7 @@ export default function App() {
 
         <Tecnologias />
         <Metodo />
+        <Certificaciones />
 
         <section className="seccion" id="trayectoria" aria-labelledby="t-trayectoria">
           <Etiqueta>Trayectoria</Etiqueta>
