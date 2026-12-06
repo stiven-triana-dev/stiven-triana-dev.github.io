@@ -239,7 +239,7 @@ export const certificaciones = [
     emisor: 'Oracle',
     nombre: 'Oracle Cloud Infrastructure Certified AI Foundations Associate',
     texto: 'Fundamentos de IA, machine learning, deep learning, IA generativa y los servicios de IA de Oracle Cloud.',
-    detalles: ['Examen 1Z0-1122 · aprobado con 83 %', 'Diciembre de 2026 · válida hasta diciembre de 2028', 'ID 333913184OCI26AICFA'],
+    detalles: ['Examen 1Z0-1122', 'Diciembre de 2026 · válida hasta diciembre de 2028', 'ID 333913184OCI26AICFA'],
   },
 ]
 
