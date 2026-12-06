@@ -241,6 +241,13 @@ export const certificaciones = [
     texto: 'Fundamentos de IA, machine learning, deep learning, IA generativa y los servicios de IA de Oracle Cloud.',
     detalles: ['Examen 1Z0-1122', 'Diciembre de 2026 · válida hasta diciembre de 2028', 'ID 333913184OCI26AICFA'],
   },
+  {
+    emisor: 'Oracle',
+    nombre: 'Oracle Agentic AI Certified Foundations Associate',
+    texto: 'Agentes de IA, LangChain y OpenAI Agent Stack, Model Context Protocol (MCP) y agentes en Oracle Cloud y Oracle AI Database.',
+    detalles: ['Examen 1Z0-1157', 'Diciembre de 2026 · válida hasta diciembre de 2028', 'ID 333913184AAI26OFA'],
+    verificar: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=3B860309CD41CDCAEFFF660EF2EF6C304732B901A0FE85282309F890334AC7F4',
+  },
 ]
 
 export const roles = ['Backend con Java y Spring Boot', 'QA y pruebas automatizadas', 'Datos con SQL', 'IA aplicada']
