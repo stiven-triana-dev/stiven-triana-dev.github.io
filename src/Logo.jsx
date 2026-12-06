@@ -107,7 +107,7 @@ export function LogoGrande() {
             </g>
           </svg>
           <span className="logo__chip logo__chip--a">
-            <i aria-hidden="true">✓</i> 808 pruebas
+            <i aria-hidden="true">✓</i> 835 pruebas
           </span>
           <span className="logo__chip logo__chip--b">
             <i aria-hidden="true">●</i> 5 apps en línea

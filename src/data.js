@@ -18,7 +18,9 @@ export const clasesDePrueba = [
   'EstudianteAutorizacionTest',
   'EstudianteServiceTest',
   'EvaluacionServiceTest',
+  'GrupoAutorizacionTest',
   'GrupoServiceTest',
+  'ListadosIntegracionTest',
   'MatriculaIntegracionTest',
   'MatriculaServiceTest',
   'MiEspacioAutorizacionTest',
@@ -42,7 +44,7 @@ export const proyectos = [
       { titulo: 'Demo con datos ficticios que se reinician', porque: 'así cualquiera la prueba con su rol sin dañar nada.' },
     ],
     resultados: [
-      { valor: '101', texto: 'pruebas automatizadas, 0 fallos' },
+      { valor: '117', texto: 'pruebas automatizadas, 0 fallos' },
       { valor: '3', texto: 'roles, cada uno con su espacio' },
       { valor: '403', texto: 'al pedir el boletín de otro estudiante' },
     ],
@@ -120,7 +122,7 @@ export const proyectos = [
       { titulo: 'Demo con cuentas de prueba que no toca el inventario real', porque: 'cualquiera la prueba como comprador o administrador sin dañar los datos de la tienda.' },
     ],
     resultados: [
-      { valor: '120', texto: 'pruebas con xUnit' },
+      { valor: '131', texto: 'pruebas con xUnit' },
       { valor: '2', texto: 'roles con permisos distintos' },
       { valor: '429', texto: 'en el 6.º intento de inicio de sesión en un minuto' },
     ],
@@ -276,7 +278,7 @@ export const metodo = [
   {
     titulo: 'Obtener el resultado',
     texto: 'Comprobarlo con pruebas, no con confianza.',
-    ejemplo: 'UniGest corre 101 pruebas en cada cambio, con 0 fallos.',
+    ejemplo: 'UniGest corre 117 pruebas en cada cambio, con 0 fallos.',
   },
 ]
 
@@ -286,7 +288,7 @@ export const terminales = [
     nombre: 'UniGest',
     comando: 'mvn test',
     pruebas: clasesDePrueba,
-    resultado: ['Tests run: 101, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
+    resultado: ['Tests run: 117, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
   },
   {
     id: 'visagshop',
@@ -307,7 +309,7 @@ export const terminales = [
     nombre: 'VisagCompras',
     comando: 'dotnet test',
     pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'PermisosApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
-    resultado: ['Passed: 120, Failed: 0', 'PostgreSQL real en GitHub Actions'],
+    resultado: ['Passed: 131, Failed: 0', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagassist',
@@ -347,15 +349,15 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '808', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '835', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '5', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 455 },
-    { nombre: 'VisagCompras', valor: 120 },
-    { nombre: 'UniGest', valor: 101 },
+    { nombre: 'VisagCompras', valor: 131 },
+    { nombre: 'UniGest', valor: 117 },
     { nombre: 'VisagStock', valor: 47 },
     { nombre: 'VisagQA', valor: 45 },
     { nombre: 'VisagShop', valor: 40 },
