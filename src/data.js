@@ -122,7 +122,7 @@ export const proyectos = [
       { titulo: 'Demo con cuentas de prueba que no toca el inventario real', porque: 'cualquiera la prueba como comprador o administrador sin dañar los datos de la tienda.' },
     ],
     resultados: [
-      { valor: '131', texto: 'pruebas con xUnit' },
+      { valor: '146', texto: 'pruebas con xUnit' },
       { valor: '2', texto: 'roles con permisos distintos' },
       { valor: '429', texto: 'en el 6.º intento de inicio de sesión en un minuto' },
     ],
@@ -308,8 +308,8 @@ export const terminales = [
     id: 'visagcompras',
     nombre: 'VisagCompras',
     comando: 'dotnet test',
-    pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'PermisosApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
-    resultado: ['Passed: 131, Failed: 0', 'PostgreSQL real en GitHub Actions'],
+    pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'RenovacionApiPruebas.cs', 'ClaveApiPruebas.cs', 'PermisosApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
+    resultado: ['Passed: 146, Failed: 0', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagassist',
@@ -349,14 +349,14 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '835', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '850', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '5', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 455 },
-    { nombre: 'VisagCompras', valor: 131 },
+    { nombre: 'VisagCompras', valor: 146 },
     { nombre: 'UniGest', valor: 117 },
     { nombre: 'VisagStock', valor: 47 },
     { nombre: 'VisagQA', valor: 45 },
