@@ -285,6 +285,7 @@ a {
 .hero {
   max-width: var(--ancho);
   min-height: calc(100vh - 80px);
+  min-height: calc(100svh - 80px);
   margin: 0 auto;
   padding: 40px 24px 40px;
   display: grid;
@@ -916,9 +917,10 @@ a {
 .certificado {
   padding: 26px;
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 20px;
   align-items: start;
+  overflow-wrap: anywhere;
 }
 .certificado__emisor {
   font: 500 0.78rem var(--mono);
@@ -1032,6 +1034,9 @@ a {
   flex-direction: column;
 }
 .proyecto__marco {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
   margin: 12px 12px 0;
   aspect-ratio: 16 / 10;
   border-radius: 14px;
@@ -1040,14 +1045,19 @@ a {
   background: var(--fondo-2);
 }
 .proyecto__foto {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
   object-position: top left;
   transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.proyecto:hover .proyecto__foto {
-  transform: scale(1.05);
+@media (hover: hover) and (pointer: fine) {
+  .proyecto:hover .proyecto__foto {
+    transform: scale(1.05);
+  }
 }
 .proyecto__sin-foto {
   width: 100%;
@@ -1565,7 +1575,7 @@ a {
 }
 .idioma__cabeza {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 14px;
 }
@@ -1779,6 +1789,97 @@ a {
   .contacto .boton {
     width: 100%;
     word-break: break-all;
+  }
+}
+
+@media (max-width: 420px) {
+  .certificado {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  body {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+  .nav {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .nav__cta {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+  .hero,
+  .manifiesto,
+  .pilares,
+  .seccion,
+  .metodo,
+  .contacto {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .boton {
+    padding: 10px 16px;
+    text-align: center;
+    overflow-wrap: normal;
+  }
+  .hero h1 {
+    font-size: clamp(1.7rem, 11vw, 2.7rem);
+  }
+  .seccion__titulo,
+  .contacto h2 {
+    font-size: clamp(1.6rem, 10vw, 2.2rem);
+  }
+  .manifiesto__titulo {
+    font-size: clamp(1.5rem, 11vw, 2.4rem);
+  }
+  .pilar__palabra {
+    font-size: clamp(2.2rem, 15vw, 3.6rem);
+  }
+  .pilar__texto {
+    font-size: 0.95rem;
+  }
+  .manifiesto__pasos {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .manifiesto__paso {
+    letter-spacing: 0.06em;
+  }
+  .etiqueta {
+    letter-spacing: 0.1em;
+  }
+  .certificado,
+  .panel,
+  .idioma,
+  .metodo__paso {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .proyecto__marco {
+    margin: 8px 8px 0;
+  }
+  .proyecto__texto {
+    padding: 14px 12px 16px;
+  }
+  .idioma__cabeza {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .panel__cifras {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .barra {
+    grid-template-columns: 70px minmax(0, 1fr) 34px;
+    gap: 6px;
+  }
+  .tecnologias {
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
   }
 }
 
