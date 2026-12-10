@@ -72,7 +72,7 @@ export const proyectos = [
     resultados: [
       { valor: '108', texto: 'productos con precio y foto' },
       { valor: 'VS-1001', texto: 'cada pedido queda con su número' },
-      { valor: '40', texto: 'pruebas automatizadas' },
+      { valor: '68', texto: 'pruebas automatizadas' },
     ],
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL', 'Sequelize', 'GitHub Actions', 'Render'],
     imagenes: [
@@ -97,7 +97,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '8 → 5', texto: 'despachos a la vez con 5 unidades: pasan exactamente 5' },
-      { valor: '47', texto: 'pruebas de API y de pantallas' },
+      { valor: '49', texto: 'pruebas de API y de pantallas' },
       { valor: '5', texto: 'tipos de movimiento con su motivo' },
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'Zod', 'PostgreSQL', 'Vitest', 'GitHub Actions'],
@@ -149,7 +149,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '21/21', texto: 'preguntas encuentran el documento correcto' },
-      { valor: '455', texto: 'pruebas con pytest' },
+      { valor: '459', texto: 'pruebas con pytest' },
       { valor: '52', texto: 'casos de evaluación con el modelo real' },
     ],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'RAG', 'API de Claude / Gemini', 'pytest', 'Docker'],
@@ -198,12 +198,12 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '6', texto: 'errores reales encontrados y corregidos' },
-      { valor: '45', texto: 'pruebas de navegador con Playwright' },
+      { valor: '48', texto: 'pruebas de navegador con Playwright' },
       { valor: '117', texto: 'comprobaciones de API con Newman' },
     ],
     stack: ['Playwright', 'TypeScript', 'Postman', 'Newman', 'GitHub Actions'],
     imagenes: [
-      { src: 'img/visagqa-reporte.png', alt: 'Reporte de Playwright con las 45 pruebas pasando y ningún fallo' },
+      { src: 'img/visagqa-reporte.png', alt: 'Reporte de Playwright con las pruebas pasando y ningún fallo' },
     ],
     enlaces: [{ texto: 'Ver el proyecto', url: 'https://github.com/stiven-triana-dev/VisagQA' }],
   },
@@ -302,15 +302,15 @@ export const terminales = [
     id: 'visagshop',
     nombre: 'VisagShop',
     comando: 'npm test',
-    pruebas: ['pages.test.js', 'orders.test.js', 'validations.test.js', 'exports.test.js', 'importCatalog.test.js', 'assistant.test.js', 'sprint4Contract.test.js', 'database.test.js'],
-    resultado: ['40 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
+    pruebas: ['pages.test.js', 'orders.test.js', 'validations.test.js', 'exports.test.js', 'importCatalog.test.js', 'assistant.test.js', 'sprint4Contract.test.js', 'passwordReset.test.js', 'payments.test.js', 'mailer.test.js', 'database.test.js'],
+    resultado: ['68 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagstock',
     nombre: 'VisagStock',
     comando: 'npm test',
-    pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx'],
-    resultado: ['47 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+    pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'formato.test.ts', 'db.test.ts', 'FormularioMovimiento.test.tsx'],
+    resultado: ['49 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
   },
   {
     id: 'visagcompras',
@@ -324,14 +324,14 @@ export const terminales = [
     nombre: 'VisagAssist',
     comando: 'pytest',
     pruebas: ['test_agente.py', 'test_chat.py', 'test_herramientas.py', 'test_identidad.py', 'test_seguridad.py', 'test_conocimiento.py', 'test_informacion.py', 'test_rag_seguridad.py'],
-    resultado: ['455 passed', 'RAG: 21/21 documentos correctos'],
+    resultado: ['459 passed', 'RAG: 21/21 documentos correctos'],
   },
   {
     id: 'visagqa',
     nombre: 'VisagQA',
     comando: 'npx playwright test',
-    pruebas: ['tienda/catalogo.spec.ts', 'tienda/carrito.spec.ts', 'tienda/pedido.spec.ts', 'tienda/cuentas.spec.ts', 'tienda/administracion.spec.ts', 'inventario/inventario.spec.ts', 'en-linea/unigest.spec.ts', 'en-linea/visagstock.spec.ts'],
-    resultado: ['45 passed', 'API: 117 comprobaciones con Newman'],
+    pruebas: ['tienda/catalogo.spec.ts', 'tienda/carrito.spec.ts', 'tienda/pedido.spec.ts', 'tienda/cuentas.spec.ts', 'tienda/administracion.spec.ts', 'inventario/inventario.spec.ts', 'en-linea/unigest.spec.ts', 'en-linea/visagstock.spec.ts', 'en-linea/publicadas.spec.ts'],
+    resultado: ['48 passed', 'API: 117 comprobaciones con Newman'],
   },
 ]
 
@@ -357,18 +357,18 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '850', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '887', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '5', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
-    { nombre: 'VisagAssist', valor: 455 },
+    { nombre: 'VisagAssist', valor: 459 },
     { nombre: 'VisagCompras', valor: 146 },
     { nombre: 'UniGest', valor: 117 },
-    { nombre: 'VisagStock', valor: 47 },
-    { nombre: 'VisagQA', valor: 45 },
-    { nombre: 'VisagShop', valor: 40 },
+    { nombre: 'VisagShop', valor: 68 },
+    { nombre: 'VisagStock', valor: 49 },
+    { nombre: 'VisagQA', valor: 48 },
   ],
 }
 
