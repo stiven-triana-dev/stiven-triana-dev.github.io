@@ -49,6 +49,7 @@ La primera versión tenía tarjetas con mucho texto: contaba **qué** hice y una
 3. **El orden importa con ScrollTrigger.** La sección que se queda fija agrega espacio a la página; las animaciones que estaban debajo calculaban mal su posición hasta que las ordené (`ScrollTrigger.sort()` y `refresh()`).
 4. **Medir antes de decir que va fluido.** Medí los cuadros por segundo mientras se baja y encontré tirones que a simple vista no se notaban.
 5. **Accesible aunque esté animado.** Los títulos que se arman palabra por palabra tienen su texto completo para los lectores de pantalla, y la ventana de «Ver más» se cierra con Esc y devuelve el foco al botón.
+6. **Esconder la espera en vez de sufrirla.** No puedo evitar que Render duerma las aplicaciones gratuitas, pero sí puedo despertarlas apenas alguien abre el portafolio: cuando pulsa «Probar la demo», ya llevan un rato arrancando.
 
 ## Problemas que tuve y cómo los resolví
 
@@ -67,3 +68,4 @@ La primera versión tenía tarjetas con mucho texto: contaba **qué** hice y una
 | En pantallas de menos de 322 px (relojes y celulares muy pequeños) toda la página se descuadraba. | Las tarjetas de certificaciones no podían encogerse por los nombres y códigos largos, y obligaban a toda la página a medir 322 px. | Dejar que el texto se parta (`minmax(0, 1fr)` y `overflow-wrap`), poner el ícono arriba en pantallas pequeñas y ajustar letras y márgenes por debajo de 360 px. Probé de 200 a 1920 px sin que nada se salga. |
 | En el iPhone, al tocar un proyecto la foto se quedaba agrandada. | Safari trata el toque como si el mouse siguiera encima (`:hover`). | Hacer ese efecto solo en equipos con mouse. |
 | La página se publicaba con Node 22, que deja de tener soporte en abril de 2027. | La versión estaba fija en `deploy.yml` desde que creé el portafolio. | Publicar con Node 24 (soporte hasta abril de 2028). Las dependencias ya estaban fijas en `package-lock.json` y se instalan con `npm ci`. |
+| Las demos tardaban hasta un minuto en abrir (UniGest, 67 segundos). | Render apaga las aplicaciones gratuitas tras 15 minutos sin visitas, y despertarlas toma tiempo. | Al cargar el portafolio, `src/despertar.js` hace una petición liviana a la dirección de estado de cada aplicación, una sola vez por visita. Mientras se lee la página, las aplicaciones ya van despertando. |
