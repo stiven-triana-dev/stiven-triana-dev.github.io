@@ -8,8 +8,8 @@ Sitio personal, desarrollador backend junior (Java · Spring Boot · PostgreSQL)
 
 - **Portada** con mi logo «ST» animado: las letras se dibujan solas, los anillos giran y el logo se inclina con el mouse. Mis roles se escriben y se borran solos.
 - **«Problema → Código»** y las palabras gigantes **Backend · Pruebas · Datos · IA**, que se llenan de color al bajar.
-- **Terminal interactiva**: eliges un proyecto (UniGest, VisagShop, VisagStock, VisagCompras, VisagAssist o VisagQA) y "corre" sus pruebas con los nombres reales de sus archivos y su resultado real.
-- **Panel en números**: 887 pruebas automatizadas, 5 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
+- **Terminal interactiva**: eliges un proyecto (UniGest, VisagShop, VisagStock, VisagCompras, VisagTRM, VisagAssist o VisagQA) y "corre" sus pruebas con los nombres reales de sus archivos y su resultado real.
+- **Panel en números**: 1.061 pruebas automatizadas, 6 aplicaciones en línea y 6 errores reales encontrados, con barras por proyecto.
 - **Servicios** con íconos y **habilidades** con el logo de cada tecnología.
 - **Proyectos** en tarjetas; «Ver más» abre una ventana con el problema, las decisiones que tomé y por qué, y el resultado.
 - **Certificaciones** en un apartado propio, con el emisor, los temas, la vigencia y el ID de cada una.
@@ -69,3 +69,4 @@ La primera versión tenía tarjetas con mucho texto: contaba **qué** hice y una
 | En el iPhone, al tocar un proyecto la foto se quedaba agrandada. | Safari trata el toque como si el mouse siguiera encima (`:hover`). | Hacer ese efecto solo en equipos con mouse. |
 | La página se publicaba con Node 22, que deja de tener soporte en abril de 2027. | La versión estaba fija en `deploy.yml` desde que creé el portafolio. | Publicar con Node 24 (soporte hasta abril de 2028). Las dependencias ya estaban fijas en `package-lock.json` y se instalan con `npm ci`. |
 | Las demos tardaban hasta un minuto en abrir (UniGest, 67 segundos). | Render apaga las aplicaciones gratuitas tras 15 minutos sin visitas, y despertarlas toma tiempo. | Al cargar el portafolio, `src/despertar.js` hace una petición liviana a la dirección de estado de cada aplicación, una sola vez por visita. Mientras se lee la página, las aplicaciones ya van despertando. |
+| La captura del bot VisagTRM era vertical y la tarjeta la habría recortado a la barra del celular. | Las tarjetas muestran la imagen en 16:10, recortada desde la esquina de arriba a la izquierda. | Armé una imagen 16:10 con la captura del chat a la izquierda y el nombre del bot a la derecha, y la guardé en JPEG (134 KB en vez de 600 KB en PNG). |

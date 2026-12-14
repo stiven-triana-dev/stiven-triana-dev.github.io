@@ -4,6 +4,7 @@ export const aplicaciones = [
   'https://visagstock.onrender.com/api/estado',
   'https://visagcompras.onrender.com/api/estado',
   'https://visagassist.onrender.com/api/v1/estado',
+  'https://visagtrm.onrender.com/api/estado',
 ]
 
 export function despertarAplicaciones({ pedir = fetch, almacen = sessionStorage } = {}) {

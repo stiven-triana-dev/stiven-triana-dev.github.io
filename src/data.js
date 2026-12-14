@@ -136,6 +136,32 @@ export const proyectos = [
     ],
   },
   {
+    id: 'visagtrm',
+    estado: 'En línea',
+    nombre: 'VisagTRM',
+    tipo: 'Bot de Telegram con la TRM del dólar y alertas',
+    problema:
+      'Saber cuándo el dólar cruza un valor sin tener que revisarlo todos los días, y que el aviso nunca se pierda ni llegue dos veces.',
+    decisiones: [
+      { titulo: 'Todo lo que se envía pasa por una cola de RabbitMQ con reintentos', porque: 'si Telegram falla o el servidor está dormido, el mensaje espera; si falla 3 veces, queda en una cola de fallidos en vez de perderse.' },
+      { titulo: 'Patrón outbox: el aviso se guarda pendiente y luego se encola', porque: 'la base y la cola no comparten transacción; así un aviso no se pierde si el servidor cae en medio y nunca se repite la misma TRM.' },
+      { titulo: 'Redis para caché y límite de mensajes, sin depender de él', porque: 'si Redis se cae, el bot sigue respondiendo: un servicio de apoyo no debe tumbar el principal.' },
+    ],
+    resultados: [
+      { valor: '173', texto: 'pruebas, 20 con PostgreSQL, Redis y RabbitMQ reales' },
+      { valor: '98 %', texto: 'de las líneas cubiertas por pruebas' },
+      { valor: '5 → 11', texto: 'reglas rotas a propósito: fallaron 11 pruebas' },
+    ],
+    stack: ['Java 21', 'Spring Boot', 'PostgreSQL', 'Redis', 'RabbitMQ', 'Testcontainers', 'Docker', 'GitHub Actions'],
+    imagenes: [
+      { src: 'img/visagtrm-chat.jpg', alt: 'Chat con el bot VisagTRM en Telegram: el saludo con los comandos, la TRM de hoy en 3.507,07 pesos y la lista de alertas' },
+    ],
+    enlaces: [
+      { texto: 'Abrir el bot', url: 'https://t.me/VisagTrmBot', nota: 'La primera respuesta puede tardar cerca de un minuto si el bot está dormido' },
+      { texto: 'Ver el código', url: 'https://github.com/stiven-triana-dev/VisagTRM' },
+    ],
+  },
+  {
     id: 'visagassist',
     estado: 'En línea',
     nombre: 'VisagAssist',
@@ -198,7 +224,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '6', texto: 'errores reales encontrados y corregidos' },
-      { valor: '48', texto: 'pruebas de navegador con Playwright' },
+      { valor: '49', texto: 'pruebas de navegador con Playwright' },
       { valor: '117', texto: 'comprobaciones de API con Newman' },
     ],
     stack: ['Playwright', 'TypeScript', 'Postman', 'Newman', 'GitHub Actions'],
@@ -320,6 +346,13 @@ export const terminales = [
     resultado: ['Passed: 146, Failed: 0', 'PostgreSQL real en GitHub Actions'],
   },
   {
+    id: 'visagtrm',
+    nombre: 'VisagTRM',
+    comando: 'mvn test',
+    pruebas: ['ClienteTrmTest', 'AlertaTest', 'LectorComandosTest', 'NumerosTest', 'TextosTest', 'ClienteTelegramTest', 'TrmEnCacheTest', 'LimiteMensajesTest', 'MensajeriaTest', 'DireccionBaseDatosTest', 'BotIntegracionTest'],
+    resultado: ['Tests run: 173, Failures: 0, Errors: 0', 'PostgreSQL, Redis y RabbitMQ reales'],
+  },
+  {
     id: 'visagassist',
     nombre: 'VisagAssist',
     comando: 'pytest',
@@ -331,14 +364,14 @@ export const terminales = [
     nombre: 'VisagQA',
     comando: 'npx playwright test',
     pruebas: ['tienda/catalogo.spec.ts', 'tienda/carrito.spec.ts', 'tienda/pedido.spec.ts', 'tienda/cuentas.spec.ts', 'tienda/administracion.spec.ts', 'inventario/inventario.spec.ts', 'en-linea/unigest.spec.ts', 'en-linea/visagstock.spec.ts', 'en-linea/publicadas.spec.ts'],
-    resultado: ['48 passed', 'API: 117 comprobaciones con Newman'],
+    resultado: ['49 passed', 'API: 117 comprobaciones con Newman'],
   },
 ]
 
 export const pilares = [
   {
     palabra: 'Backend',
-    texto: 'APIs con Java y Spring Boot, Node.js y C# con .NET, con permisos por rol y seguridad pensada desde el diseño.',
+    texto: 'APIs con Java y Spring Boot, Node.js y C# con .NET, con permisos por rol, colas de mensajes y seguridad pensada desde el diseño.',
   },
   {
     palabra: 'Pruebas',
@@ -357,18 +390,19 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '887', texto: 'pruebas automatizadas en mis proyectos' },
-    { valor: '5', texto: 'aplicaciones publicadas en línea' },
+    { valor: '1.061', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 459 },
+    { nombre: 'VisagTRM', valor: 173 },
     { nombre: 'VisagCompras', valor: 146 },
     { nombre: 'UniGest', valor: 117 },
     { nombre: 'VisagShop', valor: 68 },
     { nombre: 'VisagStock', valor: 49 },
-    { nombre: 'VisagQA', valor: 48 },
+    { nombre: 'VisagQA', valor: 49 },
   ],
 }
 
@@ -413,6 +447,9 @@ export const tecnologias = [
   'Playwright',
   'Postman',
   'Newman',
+  'Redis',
+  'RabbitMQ',
+  'Testcontainers',
   'GitHub Actions',
   'Docker',
   'Git',

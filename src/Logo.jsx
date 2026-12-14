@@ -107,10 +107,10 @@ export function LogoGrande() {
             </g>
           </svg>
           <span className="logo__chip logo__chip--a">
-            <i aria-hidden="true">✓</i> 887 pruebas
+            <i aria-hidden="true">✓</i> 1.061 pruebas
           </span>
           <span className="logo__chip logo__chip--b">
-            <i aria-hidden="true">●</i> 5 apps en línea
+            <i aria-hidden="true">●</i> 6 apps en línea
           </span>
           <span className="logo__chip logo__chip--c">Java · Spring · SQL</span>
         </div>
