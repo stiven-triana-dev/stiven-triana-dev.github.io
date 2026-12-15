@@ -28,6 +28,12 @@ export const clasesDePrueba = [
   'ReporteAcademicoServiceTest',
   'SecurityConfigTest',
   'SesionSeguridadTest',
+  'CalculadoraNotasReglasTest',
+  'CalificacionServiceReglasTest',
+  'GrupoServiceReglasTest',
+  'ReporteAcademicoReglasTest',
+  'EvaluacionServiceReglasTest',
+  'AdministradorInicializadorTest',
 ]
 
 export const proyectos = [
@@ -44,7 +50,7 @@ export const proyectos = [
       { titulo: 'Demo con datos ficticios que se reinician', porque: 'así cualquiera la prueba con su rol sin dañar nada.' },
     ],
     resultados: [
-      { valor: '117', texto: 'pruebas automatizadas, 0 fallos' },
+      { valor: '182', texto: 'pruebas automatizadas, 0 fallos' },
       { valor: '3', texto: 'roles, cada uno con su espacio' },
       { valor: '403', texto: 'al pedir el boletín de otro estudiante' },
     ],
@@ -312,7 +318,7 @@ export const metodo = [
   {
     titulo: 'Obtener el resultado',
     texto: 'Comprobarlo con pruebas, no con confianza.',
-    ejemplo: 'UniGest corre 117 pruebas en cada cambio, con 0 fallos.',
+    ejemplo: 'UniGest corre 182 pruebas en cada cambio, con 0 fallos.',
   },
 ]
 
@@ -322,7 +328,7 @@ export const terminales = [
     nombre: 'UniGest',
     comando: 'mvn test',
     pruebas: clasesDePrueba,
-    resultado: ['Tests run: 117, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
+    resultado: ['Tests run: 182, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
   },
   {
     id: 'visagshop',
@@ -390,16 +396,16 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '1.061', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '1.126', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 459 },
+    { nombre: 'UniGest', valor: 182 },
     { nombre: 'VisagTRM', valor: 173 },
     { nombre: 'VisagCompras', valor: 146 },
-    { nombre: 'UniGest', valor: 117 },
     { nombre: 'VisagShop', valor: 68 },
     { nombre: 'VisagStock', valor: 49 },
     { nombre: 'VisagQA', valor: 49 },
