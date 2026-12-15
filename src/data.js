@@ -103,7 +103,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '8 → 5', texto: 'despachos a la vez con 5 unidades: pasan exactamente 5' },
-      { valor: '49', texto: 'pruebas de API y de pantallas' },
+      { valor: '94', texto: 'pruebas de API y de pantallas' },
       { valor: '5', texto: 'tipos de movimiento con su motivo' },
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'Zod', 'PostgreSQL', 'Vitest', 'GitHub Actions'],
@@ -341,8 +341,8 @@ export const terminales = [
     id: 'visagstock',
     nombre: 'VisagStock',
     comando: 'npm test',
-    pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'formato.test.ts', 'db.test.ts', 'FormularioMovimiento.test.tsx'],
-    resultado: ['49 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+    pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'db.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx', 'Entrar.test.tsx', 'Minimo.test.tsx', 'paginas.test.tsx', 'sesion.test.tsx', 'aplicacion.test.tsx'],
+    resultado: ['94 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
   },
   {
     id: 'visagcompras',
@@ -396,7 +396,7 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '1.126', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '1.171', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
@@ -406,8 +406,8 @@ export const panel = {
     { nombre: 'UniGest', valor: 182 },
     { nombre: 'VisagTRM', valor: 173 },
     { nombre: 'VisagCompras', valor: 146 },
+    { nombre: 'VisagStock', valor: 94 },
     { nombre: 'VisagShop', valor: 68 },
-    { nombre: 'VisagStock', valor: 49 },
     { nombre: 'VisagQA', valor: 49 },
   ],
 }
