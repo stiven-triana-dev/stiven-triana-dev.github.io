@@ -290,6 +290,13 @@ export const certificaciones = [
     detalles: ['Examen 1Z0-1085', 'ID 333913184OCI26FNDCFA'],
     verificar: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=95CEBEEE208377AA118608C849C0CE683BA7E2176E7CF38E0A03FB515372E8E5',
   },
+  {
+    emisor: 'Postman',
+    nombre: 'API Testing Learning Path - Completion Certificate (V12)',
+    texto: 'Pruebas de API con Postman: un conjunto base de pruebas, manejo de errores, validación de datos, más cobertura y pruebas reutilizables.',
+    detalles: ['Postman Academy', 'Ruta de 6 cursos', 'ID u9y2ujn2y83y'],
+    verificar: 'https://verify.skilljar.com/c/u9y2ujn2y83y',
+  },
 ]
 
 export const roles = ['Backend con Java y Spring Boot', 'QA y pruebas automatizadas', 'Datos con SQL', 'IA aplicada']

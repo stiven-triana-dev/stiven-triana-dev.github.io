@@ -303,7 +303,7 @@ function Certificaciones() {
               </ul>
               {c.verificar && (
                 <a className="enlace certificado__verificar" href={c.verificar} target="_blank" rel="noopener noreferrer">
-                  Verificar en Oracle <span aria-hidden="true">↗</span>
+                  Verificar en {c.emisor} <span aria-hidden="true">↗</span>
                 </a>
               )}
             </div>
