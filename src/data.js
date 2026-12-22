@@ -50,7 +50,7 @@ export const proyectos = [
       { titulo: 'Demo con datos ficticios que se reinician', porque: 'así cualquiera la prueba con su rol sin dañar nada.' },
     ],
     resultados: [
-      { valor: '182', texto: 'pruebas automatizadas, 0 fallos' },
+      { valor: '238', texto: 'pruebas automatizadas, 0 fallos' },
       { valor: '3', texto: 'roles, cada uno con su espacio' },
       { valor: '403', texto: 'al pedir el boletín de otro estudiante' },
     ],
@@ -78,7 +78,7 @@ export const proyectos = [
     resultados: [
       { valor: '108', texto: 'productos con precio y foto' },
       { valor: 'VS-1001', texto: 'cada pedido queda con su número' },
-      { valor: '68', texto: 'pruebas automatizadas' },
+      { valor: '87', texto: 'pruebas automatizadas' },
     ],
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL', 'Sequelize', 'GitHub Actions', 'Render'],
     imagenes: [
@@ -332,7 +332,7 @@ export const metodo = [
   {
     titulo: 'Obtener el resultado',
     texto: 'Comprobarlo con pruebas, no con confianza.',
-    ejemplo: 'UniGest corre 182 pruebas en cada cambio, con 0 fallos.',
+    ejemplo: 'UniGest corre 238 pruebas en cada cambio, con 0 fallos.',
   },
 ]
 
@@ -342,14 +342,14 @@ export const terminales = [
     nombre: 'UniGest',
     comando: 'mvn test',
     pruebas: clasesDePrueba,
-    resultado: ['Tests run: 182, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
+    resultado: ['Tests run: 238, Failures: 0, Errors: 0', 'BUILD SUCCESS'],
   },
   {
     id: 'visagshop',
     nombre: 'VisagShop',
     comando: 'npm test',
     pruebas: ['pages.test.js', 'orders.test.js', 'validations.test.js', 'exports.test.js', 'importCatalog.test.js', 'assistant.test.js', 'sprint4Contract.test.js', 'passwordReset.test.js', 'payments.test.js', 'mailer.test.js', 'database.test.js'],
-    resultado: ['68 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
+    resultado: ['87 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagstock',
@@ -410,18 +410,18 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '1.171', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '1.246', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
     { nombre: 'VisagAssist', valor: 459 },
-    { nombre: 'UniGest', valor: 182 },
+    { nombre: 'UniGest', valor: 238 },
     { nombre: 'VisagTRM', valor: 173 },
     { nombre: 'VisagCompras', valor: 146 },
     { nombre: 'VisagStock', valor: 94 },
-    { nombre: 'VisagShop', valor: 68 },
+    { nombre: 'VisagShop', valor: 87 },
     { nombre: 'VisagQA', valor: 49 },
   ],
 }
