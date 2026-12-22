@@ -297,6 +297,13 @@ export const certificaciones = [
     detalles: ['Postman Academy', 'Ruta de 6 cursos', 'ID u9y2ujn2y83y'],
     verificar: 'https://verify.skilljar.com/c/u9y2ujn2y83y',
   },
+  {
+    emisor: 'Cisco',
+    nombre: 'Conceptos básicos de redes',
+    texto: 'Fundamentos de redes: direcciones IP, protocolos, TCP y UDP, redes inalámbricas, enrutamiento entre redes y servicios como DNS y DHCP.',
+    detalles: ['Cisco Networking Academy', '17 módulos y examen final'],
+    verificar: 'https://www.netacad.com/recognitions/verify/a55a83a7-047f-4d36-9211-6002c4be69e2',
+  },
 ]
 
 export const roles = ['Backend con Java y Spring Boot', 'QA y pruebas automatizadas', 'Datos con SQL', 'IA aplicada']
