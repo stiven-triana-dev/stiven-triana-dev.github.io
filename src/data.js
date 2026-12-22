@@ -103,7 +103,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '8 → 5', texto: 'despachos a la vez con 5 unidades: pasan exactamente 5' },
-      { valor: '94', texto: 'pruebas de API y de pantallas' },
+      { valor: '101', texto: 'pruebas de API y de pantallas' },
       { valor: '5', texto: 'tipos de movimiento con su motivo' },
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'Zod', 'PostgreSQL', 'Vitest', 'GitHub Actions'],
@@ -128,7 +128,7 @@ export const proyectos = [
       { titulo: 'Demo con cuentas de prueba que no toca el inventario real', porque: 'cualquiera la prueba como comprador o administrador sin dañar los datos de la tienda.' },
     ],
     resultados: [
-      { valor: '146', texto: 'pruebas con xUnit' },
+      { valor: '183', texto: 'pruebas con xUnit' },
       { valor: '2', texto: 'roles con permisos distintos' },
       { valor: '429', texto: 'en el 6.º intento de inicio de sesión en un minuto' },
     ],
@@ -181,7 +181,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '21/21', texto: 'preguntas encuentran el documento correcto' },
-      { valor: '459', texto: 'pruebas con pytest' },
+      { valor: '488', texto: 'pruebas con pytest' },
       { valor: '52', texto: 'casos de evaluación con el modelo real' },
     ],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'RAG', 'API de Claude / Gemini', 'pytest', 'Docker'],
@@ -356,14 +356,14 @@ export const terminales = [
     nombre: 'VisagStock',
     comando: 'npm test',
     pruebas: ['api.test.ts', 'limite.test.ts', 'estado.test.ts', 'db.test.ts', 'formato.test.ts', 'FormularioMovimiento.test.tsx', 'Entrar.test.tsx', 'Minimo.test.tsx', 'paginas.test.tsx', 'sesion.test.tsx', 'aplicacion.test.tsx'],
-    resultado: ['94 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
+    resultado: ['101 pruebas, 0 fallos', '8 despachos a la vez con 5 unidades: pasan 5'],
   },
   {
     id: 'visagcompras',
     nombre: 'VisagCompras',
     comando: 'dotnet test',
-    pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'RenovacionApiPruebas.cs', 'ClaveApiPruebas.cs', 'PermisosApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
-    resultado: ['Passed: 146, Failed: 0', 'PostgreSQL real en GitHub Actions'],
+    pruebas: ['NitPruebas.cs', 'OrdenPruebas.cs', 'ProveedoresApiPruebas.cs', 'OrdenesApiPruebas.cs', 'CostosApiPruebas.cs', 'SesionApiPruebas.cs', 'RenovacionApiPruebas.cs', 'ClaveApiPruebas.cs', 'PermisosApiPruebas.cs', 'SeguridadApiPruebas.cs', 'UsuariosApiPruebas.cs', 'DemoApiPruebas.cs', 'ConexionPruebas.cs', 'ClaveJwtPruebas.cs'],
+    resultado: ['Passed: 183, Failed: 0', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagtrm',
@@ -376,8 +376,8 @@ export const terminales = [
     id: 'visagassist',
     nombre: 'VisagAssist',
     comando: 'pytest',
-    pruebas: ['test_agente.py', 'test_chat.py', 'test_herramientas.py', 'test_identidad.py', 'test_seguridad.py', 'test_conocimiento.py', 'test_informacion.py', 'test_rag_seguridad.py'],
-    resultado: ['459 passed', 'RAG: 21/21 documentos correctos'],
+    pruebas: ['test_agente.py', 'test_chat.py', 'test_herramientas.py', 'test_identidad.py', 'test_seguridad.py', 'test_ataques.py', 'test_conocimiento.py', 'test_informacion.py', 'test_rag_seguridad.py'],
+    resultado: ['488 passed', 'RAG: 21/21 documentos correctos'],
   },
   {
     id: 'visagqa',
@@ -410,17 +410,17 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '1.246', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '1.319', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
-    { nombre: 'VisagAssist', valor: 459 },
+    { nombre: 'VisagAssist', valor: 488 },
     { nombre: 'UniGest', valor: 238 },
+    { nombre: 'VisagCompras', valor: 183 },
     { nombre: 'VisagTRM', valor: 173 },
-    { nombre: 'VisagCompras', valor: 146 },
-    { nombre: 'VisagStock', valor: 94 },
+    { nombre: 'VisagStock', valor: 101 },
     { nombre: 'VisagShop', valor: 87 },
     { nombre: 'VisagQA', valor: 49 },
   ],
