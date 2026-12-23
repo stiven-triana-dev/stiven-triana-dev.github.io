@@ -78,7 +78,7 @@ export const proyectos = [
     resultados: [
       { valor: '108', texto: 'productos con precio y foto' },
       { valor: 'VS-1001', texto: 'cada pedido queda con su número' },
-      { valor: '87', texto: 'pruebas automatizadas' },
+      { valor: '89', texto: 'pruebas automatizadas' },
     ],
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL', 'Sequelize', 'GitHub Actions', 'Render'],
     imagenes: [
@@ -181,7 +181,7 @@ export const proyectos = [
     ],
     resultados: [
       { valor: '21/21', texto: 'preguntas encuentran el documento correcto' },
-      { valor: '488', texto: 'pruebas con pytest' },
+      { valor: '495', texto: 'pruebas con pytest' },
       { valor: '52', texto: 'casos de evaluación con el modelo real' },
     ],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'RAG', 'API de Claude / Gemini', 'pytest', 'Docker'],
@@ -349,7 +349,7 @@ export const terminales = [
     nombre: 'VisagShop',
     comando: 'npm test',
     pruebas: ['pages.test.js', 'orders.test.js', 'validations.test.js', 'exports.test.js', 'importCatalog.test.js', 'assistant.test.js', 'sprint4Contract.test.js', 'passwordReset.test.js', 'payments.test.js', 'mailer.test.js', 'database.test.js'],
-    resultado: ['87 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
+    resultado: ['89 pruebas, 0 fallos', 'PostgreSQL real en GitHub Actions'],
   },
   {
     id: 'visagstock',
@@ -377,7 +377,7 @@ export const terminales = [
     nombre: 'VisagAssist',
     comando: 'pytest',
     pruebas: ['test_agente.py', 'test_chat.py', 'test_herramientas.py', 'test_identidad.py', 'test_seguridad.py', 'test_ataques.py', 'test_conocimiento.py', 'test_informacion.py', 'test_rag_seguridad.py'],
-    resultado: ['488 passed', 'RAG: 21/21 documentos correctos'],
+    resultado: ['495 passed', 'RAG: 21/21 documentos correctos'],
   },
   {
     id: 'visagqa',
@@ -410,18 +410,18 @@ export const pilares = [
 
 export const panel = {
   cifras: [
-    { valor: '1.319', texto: 'pruebas automatizadas en mis proyectos' },
+    { valor: '1.328', texto: 'pruebas automatizadas en mis proyectos' },
     { valor: '6', texto: 'aplicaciones publicadas en línea' },
     { valor: '6', texto: 'errores reales encontrados con VisagQA' },
     { valor: '+2', texto: 'años en un semillero de investigación' },
   ],
   barras: [
-    { nombre: 'VisagAssist', valor: 488 },
+    { nombre: 'VisagAssist', valor: 495 },
     { nombre: 'UniGest', valor: 238 },
     { nombre: 'VisagCompras', valor: 183 },
     { nombre: 'VisagTRM', valor: 173 },
     { nombre: 'VisagStock', valor: 101 },
-    { nombre: 'VisagShop', valor: 87 },
+    { nombre: 'VisagShop', valor: 89 },
     { nombre: 'VisagQA', valor: 49 },
   ],
 }
