@@ -645,7 +645,7 @@ export default function App() {
             <Titulo as="h1" texto="Backend que se prueba antes de llegar a producción." />
             <Roles />
             <p className="hero__intro" data-revelar>
-              Estudiante de sexto semestre de Ingeniería de Sistemas en San Gil, Santander. Construyo con Java, Spring Boot y
+              Estudiante de séptimo semestre de Ingeniería de Sistemas en San Gil, Santander. Construyo con Java, Spring Boot y
               PostgreSQL, y no doy nada por terminado sin pruebas automatizadas.
             </p>
             <div className="hero__acciones" data-revelar>
