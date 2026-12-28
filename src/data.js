@@ -265,7 +265,7 @@ export const trayectoria = [
   { fecha: 'Feb. 2024 – hoy', titulo: 'Ingeniería de Sistemas · UNISANGIL', texto: 'Séptimo semestre. Grado previsto: diciembre de 2027.' },
   { fecha: 'May. 2024 – hoy', titulo: 'Semillero de investigación GIBD-SI', texto: 'Grupo HYDRA. Proyecto Mundo Muelitas y 2 ponencias en encuentros de semilleros.' },
   { fecha: 'Ene. 2025 – Ene. 2026', titulo: 'Salvavidas · Hotel Castillo Resort San Gil', texto: 'Supervisión de la seguridad de los usuarios, prevención de riesgos y respuesta ante emergencias.' },
-  { fecha: 'Ene. 2026 – Nov. 2026', titulo: 'Mesero · MonteMalva y Hype Market', texto: 'Atención al cliente en alta demanda, coordinando pedidos con cocina y el resto del equipo.' },
+  { fecha: 'Ene. 2026 – Nov. 2026', titulo: 'Mesero · Restaurante MonteMalva y bar Hype Market', texto: 'Atención al cliente en alta demanda: mesas, pedidos y caja, coordinando con el equipo para cumplir los tiempos.' },
 ]
 
 export const certificaciones = [
