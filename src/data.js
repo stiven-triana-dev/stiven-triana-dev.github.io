@@ -249,13 +249,13 @@ export const proyectos = [
     decisiones: [
       { titulo: 'Un serious game tipo arcade en Unity', porque: 'a los niños de 5 a 8 años se les enseña mejor jugando.' },
       { titulo: 'Iteraciones con la metodología SUM', porque: 'está pensada para equipos pequeños que hacen videojuegos.' },
-      { titulo: 'Mi parte: sprites, animaciones y el escenario del nivel 1', porque: 'el equipo era de tres estudiantes y nos repartimos el juego.' },
+      { titulo: 'Mi parte: los movimientos en C#, los sprites, las animaciones y el escenario del nivel 1', porque: 'el equipo era de tres estudiantes y nos repartimos el juego.' },
     ],
     resultados: [
       { valor: '2', texto: 'ponencias en encuentros de semilleros' },
       { valor: '3', texto: 'estudiantes en el equipo' },
     ],
-    stack: ['Unity', 'Inkscape', 'Blender', 'Metodología SUM'],
+    stack: ['Unity', 'C#', 'Inkscape', 'Blender', 'Metodología SUM'],
     imagenes: [],
     enlaces: [],
   },
