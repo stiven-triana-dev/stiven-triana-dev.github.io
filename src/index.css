@@ -1607,11 +1607,6 @@ a {
   background: color-mix(in srgb, var(--ok) 10%, transparent);
   white-space: nowrap;
 }
-.idioma__nivel--avance {
-  color: var(--acento-2);
-  border-color: color-mix(in srgb, var(--acento) 40%, transparent);
-  background: var(--acento-suave);
-}
 .idioma__escala {
   height: 8px;
   border-radius: 999px;
@@ -1647,12 +1642,6 @@ a {
   color: var(--sobre-acento);
   border-color: transparent;
   background: linear-gradient(135deg, var(--acento-2), var(--acento));
-}
-.idioma__marco li.actual {
-  opacity: 1;
-  color: var(--acento-2);
-  border: 1px dashed var(--acento-2);
-  background: var(--acento-suave);
 }
 @media (max-width: 640px) {
   .idiomas__lista {

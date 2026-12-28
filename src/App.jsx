@@ -356,11 +356,11 @@ function Tecnologias() {
                 <h4>Inglés</h4>
                 <p>Leo documentación técnica sin problema</p>
               </div>
-              <span className="idioma__nivel idioma__nivel--avance">B1 en formación</span>
+              <span className="idioma__nivel">B1</span>
             </div>
-            <ol className="idioma__marco" aria-label="Marco común europeo: A2 alcanzado, B1 en formación">
+            <ol className="idioma__marco" aria-label="Marco común europeo: B1 alcanzado">
               {['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((n) => (
-                <li key={n} className={n === 'A1' || n === 'A2' ? 'hecho' : n === 'B1' ? 'actual' : ''}>
+                <li key={n} className={['A1', 'A2', 'B1'].includes(n) ? 'hecho' : ''}>
                   {n}
                 </li>
               ))}
